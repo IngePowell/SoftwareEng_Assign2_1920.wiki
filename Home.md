@@ -14,4 +14,4 @@ Yes, I do agree. It is a good idea. NA
 
 Yes. Are there any requirements descriptions that could be improved? ER
 
-Yes, I feel like the description for FR008 could be improved. EPE
+Yes, I feel like the description for FR007 could be improved. EPE
