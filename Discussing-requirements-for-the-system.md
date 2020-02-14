@@ -31,3 +31,5 @@ Moving onto the Non-Functional Requirements, there are a couple of duplicates li
 I completely agree with you, ER. Let's do some merging again. NA
 
 After looking at the Non-Functional Requirements, I think we should merge them similar to how we merged some of the Functional requirements. EPE.
+
+NFR001 and NFR007 were merged together, with the description of NFR007 being added on to the end of NFR001 as it had a little bit more information. EPE
