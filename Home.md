@@ -7,3 +7,5 @@ Hello NA, I think that would be a good idea. The one functional requirement that
 There is also a duplicate of the "Making an appointment" requirement. ER
 
 Yes, there are few repeating requirements. Number 3,4 and 8; 5 and 7; 6 and 9. NA
+
+Do we all agree that merging the duplicates together as one is a good idea? EPE
