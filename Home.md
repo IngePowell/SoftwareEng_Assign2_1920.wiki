@@ -14,6 +14,8 @@ Yes, I do agree. It is a good idea. NA
 
 Yes. Are there any requirements descriptions that could be improved? ER
 
+So we will be merging FR003, FR004 AND FR008 together by removing FR004 and FR008 and adding the initials to FR003. EPE.
+
 Yes, I feel like the description for FR007 could be improved. EPE
 
 How can the description for FR007 can be improved? NA
