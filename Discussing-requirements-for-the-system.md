@@ -20,4 +20,6 @@ Yes, I feel like the description for FR007 could be improved. EPE
 
 How can the description for FR007 can be improved? NA
 
-Stating that the system will allow the user to log in is correct, but it is also important to include the fact that the system must make buttons visible or invisible depending on the level of access a staff member has. EPE
+Stating that the system will allow the user to log in is correct, but it is also important to include the fact that the system must make buttons visible or invisible depending on the level of access a staff member has. EPE.
+
+I have also noticed that FR006 and FR009 are very similar. Would it be a good idea to merge these two together? EPE.
