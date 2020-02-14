@@ -3,3 +3,5 @@ Welcome to the SoftwareEng_Assign2_1920 wiki!
 Hello guys, I have noticed that our functional changes are same or very similar. I think we need to make some changes or merge together the repeating ones. NA
 
 Hello NA, I think that would be a good idea. The one functional requirement that is similar is the requirement to create a new patient record. EPE
+
+There is also a duplicate of the "Making an appointment" requirement. ER
