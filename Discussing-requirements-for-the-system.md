@@ -28,6 +28,6 @@ Yes, let's merge it. And it is a good idea you have changed number FR004. NA
 
 Moving onto the Non-Functional Requirements, there are a couple of duplicates listed. These are NFR002 and NFR006, and NFR001 and NFR007. ER
 
-I completely agree with you, Elliot. Let's do some merging again. NA
+I completely agree with you, ER. Let's do some merging again. NA
 
 After looking at the Non-Functional Requirements, I think we should merge them similar to how we merged some of the Functional requirements. EPE.
