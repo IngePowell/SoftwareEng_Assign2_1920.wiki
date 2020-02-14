@@ -27,3 +27,5 @@ I have also noticed that FR006 and FR009 are very similar. Would it be a good id
 Yes, let's merge it. And it is a good idea you have changed number FR004. NA
 
 Moving onto the Non-Functional Requirements, there are a couple of duplicates listed. These are NFR002 and NFR006, and NFR001 and NFR007. ER
+
+I completely agree with you, Elliot. Let's do some merging again. NA
