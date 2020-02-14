@@ -9,3 +9,5 @@ There is also a duplicate of the "Making an appointment" requirement. ER
 Yes, there are few repeating requirements. Number 3,4 and 8; 5 and 7; 6 and 9. NA
 
 Do we all agree that merging the duplicates together as one is a good idea? EPE
+
+Yes, I do agree. It is a good idea. NA
