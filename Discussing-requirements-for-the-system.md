@@ -39,3 +39,5 @@ I have added three non-function requirements, NFR008, NF009 and NF010. Each one 
 Thanks, TJN. Looking at NFR010, "and other important aspects of handling data" is a bit vague and should be removed and split of into its own requirement. AG
 
 I have removed the second half of NFR010, I'll leave it as a specific requirement for the Computer Missuse Act. TJN
+
+Also, NFR008 should indicate what sufficient documentation is, give a couple of examples possibly? AG
