@@ -45,3 +45,5 @@ Also, NFR008 should indicate what sufficient documentation is, give a couple of 
 Maybe we could add technical documentation and user documentation as examples for NFR008. How does that sound? TJN
 
 That would be much better. AG
+
+FR012 could do with some rephrasing. It doesn't roll off the tongue very well. TJN
