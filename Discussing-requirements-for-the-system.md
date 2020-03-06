@@ -41,3 +41,5 @@ Thanks, TJN. Looking at NFR010, "and other important aspects of handling data" i
 I have removed the second half of NFR010, I'll leave it as a specific requirement for the Computer Missuse Act. TJN
 
 Also, NFR008 should indicate what sufficient documentation is, give a couple of examples possibly? AG
+
+Maybe we could add technical documentation and user documentation as examples for NFR008. How does that sound? TJN
