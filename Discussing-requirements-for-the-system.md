@@ -37,3 +37,5 @@ NFR001 and NFR007 were merged together, with the description of NFR007 being add
 I have added three non-function requirements, NFR008, NF009 and NF010. Each one refers to the system's documentation. TJN
 
 Thanks, TJN. Looking at NFR010, "and other important aspects of handling data" is a bit vague and should be removed and split of into its own requirement. AG
+
+I have removed the second half of NFR010, I'll leave it as a specific requirement for the Computer Missuse Act. TJN
