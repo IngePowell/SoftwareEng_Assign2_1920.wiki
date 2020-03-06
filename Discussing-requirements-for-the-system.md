@@ -35,3 +35,5 @@ After looking at the Non-Functional Requirements, I think we should merge them s
 NFR001 and NFR007 were merged together, with the description of NFR007 being added on to the end of NFR001 as it had a little bit more information. EPE
 
 I have added three non-function requirements, NFR008, NF009 and NF010. Each one refers to the system's documentation. TJN
+
+Thanks, TJN. Looking at NFR010, "and other important aspects of handling data" is a bit vague and should be removed and split of into its own requirement. AG
