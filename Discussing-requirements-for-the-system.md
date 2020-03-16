@@ -53,3 +53,9 @@ NFR012 could also include the UK's data protection act as a requirement as they 
 Requirement_ID: FR013 Do you think this could be a permissions logon right only, i.e limited to higher access, Practice Manager only. Also, maybe the report should be by medication for the day by each doctor instead of just a list of all. And would think it advisable to keep patient details off the report due to GDPR. JB
 
 Requirement_ID: FR014,  Record of Room used, could this be extended to show available rooms also? JB 
+
+I agree that would work better. CR
+
+FR016: That's a really good idea, could we maybe book out days in which doctors purely do home visits in order to avoid clashing with office hours on the system?
+
+NFR016: This is a great idea for helping filter the levels of access within the system.
