@@ -49,3 +49,5 @@ That would be much better. AG
 FR012 could do with some rephrasing. It doesn't roll off the tongue very well. TJN
 
 NFR012 could also include the UK's data protection act as a requirement as they are very similar legislations. TJN
+
+Requirement_ID: FR013 Do you think this could be a permissions logon right only, i.e limited to higher access, Practice Manager only. Also, maybe the report should be by medication for the day by each doctor instead of just a list of all. And would think it advisable to keep patient details off the report due to GDPR. 
